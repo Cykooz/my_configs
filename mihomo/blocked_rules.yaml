@@ -37,6 +37,8 @@ payload:
   - DOMAIN-SUFFIX,npmjs.com
   - DOMAIN-SUFFIX,pypi.org
   - DOMAIN-SUFFIX,atlassian.net
+  - Sansung, SmartThings
+  - GEOSITE,samsung
     # Other
   - DOMAIN-SUFFIX,habr.com
   - DOMAIN-SUFFIX,cloudike.com
